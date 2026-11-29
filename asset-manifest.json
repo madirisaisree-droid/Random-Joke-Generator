@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Random-Joke-Generator/static/css/main.e1d9a0a6.css",
-    "main.js": "/Random-Joke-Generator/static/js/main.35763f81.js",
+    "main.js": "/Random-Joke-Generator/static/js/main.1d6d02b5.js",
     "index.html": "/Random-Joke-Generator/index.html",
     "main.e1d9a0a6.css.map": "/Random-Joke-Generator/static/css/main.e1d9a0a6.css.map",
-    "main.35763f81.js.map": "/Random-Joke-Generator/static/js/main.35763f81.js.map"
+    "main.1d6d02b5.js.map": "/Random-Joke-Generator/static/js/main.1d6d02b5.js.map"
   },
   "entrypoints": [
     "static/css/main.e1d9a0a6.css",
-    "static/js/main.35763f81.js"
+    "static/js/main.1d6d02b5.js"
   ]
 }
